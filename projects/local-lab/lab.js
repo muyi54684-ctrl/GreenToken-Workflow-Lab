@@ -1,6 +1,6 @@
 'use strict';
 const el=id=>document.getElementById(id);
-let serverMode, current, busy=false;
+let preferred,serverMode, current, busy=false;
 async function api(path,body) {
   const response=await fetch('/api/'+path,body?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}:{});
   const data=await response.json();
@@ -30,10 +30,10 @@ async function perform(message,operation) {
   finally{busy=false;displayButtons();}
 }
 async function historyList(){
-  const {mode,items}=await api('list');serverMode=mode;
+  const {mode,items,preferred:id,providers}=await api('list');serverMode=mode;preferred=providers?.find(p=>p.id===id);
   el('mode').textContent=mode==='offline'?'本地离线演练':'真实调用模式';
   el('live-entry').hidden=mode!=='offline';
-  el('hint').textContent=mode==='offline'?'演练按标点拆分输入，Review 返回演练初稿，真实模型调用为 0。':'模型 deepseek-v4-pro。生成初稿会发起一次真实请求。';
+  el('hint').textContent=mode==='offline'?'演练按标点拆分输入，Review 返回演练初稿，真实模型调用为 0。':preferred.label+' · '+preferred.model+'。生成初稿会发起一次真实请求。';
   const select=el('history');select.replaceChildren(new Option('雨夜校园 · 历史真实对照','archive'));
   for(const e of items)select.add(new Option((e.mode==='offline'?'演练':'真实')+' · '+e.title+' · '+new Date(e.created).toLocaleTimeString(),e.id));
   if(current)select.value=current.id;
@@ -60,7 +60,7 @@ async function display(e){
   displayButtons();
 }
 function confirmation(label){
-  return serverMode==='offline'||confirm(label+'将向 deepseek-v4-pro 发起 1 次真实请求，按实际用量计费。确认执行？');
+  return serverMode==='offline'||confirm(label+'将向 '+preferred.label+' '+preferred.model+' 发起 1 次真实请求，按实际用量计费。确认执行？');
 }
 function remember(id){
   const url=new URL(location.href);
@@ -83,7 +83,7 @@ el('generate').onclick=()=>{
   if(!confirmation('生成初稿'))return;
   const id=crypto.randomUUID();
   perform('生成中，请等待本次请求完成。',async()=>{
-    const e=await api('generate',{id,script:el('script').value,language:el('language').value,confirmation:serverMode==='live'?'deepseek-v4-pro':null});
+    const e=await api('generate',{id,script:el('script').value,language:el('language').value,provider:preferred?.id,confirmation:preferred?.model});
     await historyList();await display(e);
   });
 };
@@ -93,12 +93,12 @@ document.querySelectorAll('[data-group]').forEach(box=>box.onchange=displayButto
 el('run-selected').onclick=()=>{
   const selected=selection();
   const calls=selected.filter(group=>group!=='skip').length;
-  if(serverMode==='live' && calls && !confirm('运行 '+selected.join('、')+'，共 '+calls+' 次真实 Review 请求，按实际用量计费。继续？'))return;
+  if(serverMode==='live' && calls && !confirm('向 '+current.model+' 运行 '+selected.join('、')+'，共 '+calls+' 次真实 Review 请求，按实际用量计费。继续？'))return;
   const id=current.id;
   perform('准备对照…',async()=>{
     for(const group of selected){
       el('status').textContent='正在运行 '+group+'，已完成的结果会先显示在下方。';
-      await display(await api('run',{id,group,confirmation:serverMode==='live'?'deepseek-v4-pro':null}));
+      await display(await api('run',{id,group,confirmation:serverMode==='live'?current.model:null}));
     }
     el('comparison').scrollIntoView({block:'start'});
   });

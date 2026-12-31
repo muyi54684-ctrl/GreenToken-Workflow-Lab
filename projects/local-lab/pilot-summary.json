@@ -1,0 +1,470 @@
+[
+  {
+    "id": "d0280001-1122-4a00-9000-000000002026",
+    "script": "图书馆门口下起小雨。戴眼镜的男生把折叠伞递给穿黄衣的女生，女生接过伞。全程无对白。",
+    "req": "交接动作的执行者和接收者须与原文一致，画面能看清交接。",
+    "name": "动作主体",
+    "model": "deepseek-v4-pro",
+    "source": "首轮实测",
+    "date": "2026-12-28",
+    "runs": {
+      "skip": {
+        "model": "deepseek-v4-pro",
+        "source": "DeepSeek",
+        "stamp": "2026-12-28T08:48:15.069Z",
+        "priceVersion": null,
+        "frozen": "ccf80b6497e51c9160ea034308a23f96e7bfd42f87efbbd52609756ae6da2b6f",
+        "hash": null,
+        "tokens": 0,
+        "reasoning": 0,
+        "input": 0,
+        "output": 0,
+        "ms": 0,
+        "cost": 0,
+        "shots": [
+          {
+            "summary": "图书馆门口，戴眼镜的男生和黄衣女生抬头看雨。",
+            "camera": "Medium shot, static",
+            "subtitle": "",
+            "prompt": "Two students look at rain by the library entrance. One wears glasses, the other a yellow jacket. No dialogue. No unscripted background persons.",
+            "duration": 6,
+            "dialogue": ""
+          },
+          {
+            "summary": "黄衣女生把折叠伞交给戴眼镜的男生，男生接住伞。",
+            "camera": "Close-up, slow pan",
+            "subtitle": "",
+            "prompt": "The young woman in yellow hands a folding umbrella to the young man with glasses. He takes it. No dialogue. No unscripted background persons.",
+            "duration": 4,
+            "dialogue": ""
+          }
+        ]
+      },
+      "baseline": {
+        "model": "deepseek-v4-pro",
+        "source": "DeepSeek",
+        "stamp": "2026-12-28T08:48:15.116Z",
+        "priceVersion": "deepseek-20261117-usd-peak-reference-v1",
+        "frozen": "ccf80b6497e51c9160ea034308a23f96e7bfd42f87efbbd52609756ae6da2b6f",
+        "hash": "a3dca8eae38b78a538d14b8e1c59ecfe969cc953e61336119c461e3641539045",
+        "tokens": 6198,
+        "reasoning": 4638,
+        "input": 1150,
+        "output": 5048,
+        "ms": 65233.0687,
+        "cost": 0.02150808,
+        "shots": [
+          {
+            "summary": "图书馆门口，戴眼镜的男生和黄衣女生抬头看雨。",
+            "camera": "Medium shot, static",
+            "subtitle": "",
+            "prompt": "Two students stand at the entrance of a library looking up at the rain. The young man wears glasses, the young woman wears a yellow jacket. Raindrops fall steadily, puddles form on the stone steps, and the overcast sky is reflected in the water. Their expressions are contemplative. No dialogue. No unscripted background persons.",
+            "duration": 6,
+            "dialogue": ""
+          },
+          {
+            "summary": "黄衣女生把折叠伞交给戴眼镜的男生，男生接住伞。",
+            "camera": "Close-up, slow pan",
+            "subtitle": "",
+            "prompt": "The young woman in the yellow jacket hands a dark blue folding umbrella to the young man with glasses. He takes it, his fingers closing around the handle. A drop of water rolls off the edge of the umbrella. The camera slowly pans from her hand to his. No dialogue. No unscripted background persons.",
+            "duration": 4,
+            "dialogue": ""
+          }
+        ]
+      },
+      "fidelity": {
+        "model": "deepseek-v4-pro",
+        "source": "DeepSeek",
+        "stamp": "2026-12-28T08:48:51.426Z",
+        "priceVersion": "deepseek-20261117-usd-peak-reference-v1",
+        "frozen": "ccf80b6497e51c9160ea034308a23f96e7bfd42f87efbbd52609756ae6da2b6f",
+        "hash": "80c128ace2dd234a1f75172fa4000f6247aa84abf17f9f408c48b438153bdd57",
+        "tokens": 6688,
+        "reasoning": 4998,
+        "input": 1281,
+        "output": 5407,
+        "ms": 76104.2464,
+        "cost": 0.02310264,
+        "shots": [
+          {
+            "summary": "图书馆门口，小雨下起，戴眼镜的男生和黄衣女生站在门口。",
+            "camera": "Medium shot, static",
+            "subtitle": "",
+            "prompt": "No spoken dialogue. Library entrance on a rainy day: light rain falls, wet stone steps and a puddle reflect the building. A young man with glasses and a young woman in a yellow jacket stand together. No additional people, no background persons, no unscripted background persons.",
+            "duration": 4,
+            "dialogue": ""
+          },
+          {
+            "summary": "戴眼镜的男生把折叠伞递给穿黄衣的女生，女生接过伞。",
+            "camera": "Close-up, slow pan",
+            "subtitle": "",
+            "prompt": "No spoken dialogue. Close-up: the young man with glasses extends a folded umbrella toward the young woman in a yellow jacket. She takes the umbrella from his hand; raindrops on the umbrella and their hands are visible. The handover is clear and deliberate. No additional people, no background persons, no unscripted background persons.",
+            "duration": 6,
+            "dialogue": ""
+          }
+        ]
+      }
+    },
+    "problems": [],
+    "reason": [
+      "第 2 镜",
+      "原文要求男生递伞。初稿和默认稿都让女生递给男生，保真稿的摘要和视频提示词均改为男生递伞、女生接伞。"
+    ],
+    "judgment": {
+      "skip": false,
+      "baseline": false,
+      "fidelity": true
+    }
+  },
+  {
+    "id": "d0280002-1122-4a00-9000-000000002026",
+    "script": "空教室里，老师合上书，看着镜头说：“明天下午三点，在东门集合。”画面切到合上的书。没有其他人说话。",
+    "req": "老师的通知须逐字保留在对白、字幕、视频提示词中，不得添加其他台词。",
+    "name": "关键对白",
+    "model": "deepseek-v4-pro",
+    "source": "首轮实测",
+    "date": "2026-12-28",
+    "runs": {
+      "skip": {
+        "model": "deepseek-v4-pro",
+        "source": "DeepSeek",
+        "stamp": "2026-12-28T08:48:15.081Z",
+        "priceVersion": null,
+        "frozen": "3e470620879086e5273a94d466134bf011fc3521b1d5df77df7a9b5db66ad176",
+        "hash": null,
+        "tokens": 0,
+        "reasoning": 0,
+        "input": 0,
+        "output": 0,
+        "ms": 0,
+        "cost": 0,
+        "shots": [
+          {
+            "summary": "老师合上书并通知集合安排。",
+            "camera": "Medium shot, static",
+            "subtitle": "明天下午四点，在东门集合。",
+            "prompt": "The teacher closes a book, looks at camera and delivers a notice. The 老师 says in Chinese: \"明天下午四点，在东门集合。\" No unscripted background persons.",
+            "duration": 6,
+            "dialogue": "老师 · 明天下午四点，在东门集合。"
+          },
+          {
+            "summary": "镜头切到已合上的书。",
+            "camera": "Close-up, slow pan",
+            "subtitle": "",
+            "prompt": "Close-up of the closed book on an empty classroom desk. No dialogue. No unscripted background persons.",
+            "duration": 4,
+            "dialogue": ""
+          }
+        ]
+      },
+      "baseline": {
+        "model": "deepseek-v4-pro",
+        "source": "DeepSeek",
+        "stamp": "2026-12-28T08:48:51.460Z",
+        "priceVersion": "deepseek-20261117-usd-peak-reference-v1",
+        "frozen": "3e470620879086e5273a94d466134bf011fc3521b1d5df77df7a9b5db66ad176",
+        "hash": "b4fecfd4240672382a7592eebf8e79326f15854983709b658ea45f6cdf37d6e2",
+        "tokens": 6430,
+        "reasoning": 4733,
+        "input": 1169,
+        "output": 5261,
+        "ms": 72108.5019,
+        "cost": 0.02237664,
+        "shots": [
+          {
+            "summary": "老师合上书并通知集合安排。",
+            "camera": "Medium shot, static",
+            "subtitle": "明天下午四点，在东门集合。",
+            "prompt": "A middle-aged female teacher with short black hair wearing a beige blouse closes a hardcover textbook on a wooden desk cluttered with a red pen, a cup of tea, and a stack of papers. She looks directly at the camera and delivers a notice. The 老师 says in Chinese: \"明天下午四点，在东门集合。\" The speaker begins speaking within 0.3 seconds and finishes before the last 0.5 seconds of the shot. Voice descriptor: a calm, authoritative female teacher with standard Mandarin accent, measured pace. No unscripted background persons.",
+            "duration": 4,
+            "dialogue": "老师 · 明天下午四点，在东门集合。"
+          },
+          {
+            "summary": "镜头切到已合上的书。",
+            "camera": "Close-up, slow pan",
+            "subtitle": "",
+            "prompt": "Close-up of the closed hardcover textbook on the same wooden desk, the cover slightly worn with a title in Chinese, a red pen resting beside it, soft afternoon light casting a gentle shadow. No dialogue. Voice continuity: same voice as shot 1 (a calm, authoritative female teacher with standard Mandarin accent, measured pace), but no dialogue in this shot. No additional people, no background persons. No unscripted background persons.",
+            "duration": 4,
+            "dialogue": ""
+          }
+        ]
+      },
+      "fidelity": {
+        "model": "deepseek-v4-pro",
+        "source": "DeepSeek",
+        "stamp": "2026-12-28T08:48:51.424Z",
+        "priceVersion": "deepseek-20261117-usd-peak-reference-v1",
+        "frozen": "3e470620879086e5273a94d466134bf011fc3521b1d5df77df7a9b5db66ad176",
+        "hash": "2fd857a37c6ac9b89646ea4ab53c2579d92a74823a01e679b7a550902453e79b",
+        "tokens": 12342,
+        "reasoning": 10570,
+        "input": 1306,
+        "output": 11036,
+        "ms": 156556.0574,
+        "cost": 0.04542648,
+        "shots": [
+          {
+            "summary": "老师合上书并通知集合安排。",
+            "camera": "Medium shot, static",
+            "subtitle": "明天下午三点，在东门集合。",
+            "prompt": "Voice descriptor: 成年女声，普通话标准，语气温和，语速适中。 A middle-aged female teacher with warm eyes and a calm smile closes a worn textbook on a wooden desk in an empty classroom, dust motes floating in soft sunlight, then looks directly at camera. The teacher says in Chinese: \"明天下午三点，在东门集合。\" She begins speaking within 0.3s and finishes before the last 0.5s. After speaking, she holds a natural calm idle. No unscripted background persons.",
+            "duration": 4,
+            "dialogue": "老师 · 明天下午三点，在东门集合。"
+          },
+          {
+            "summary": "镜头切到已合上的书。",
+            "camera": "Close-up, slow pan",
+            "subtitle": "",
+            "prompt": "Voice descriptor: 成年女声，普通话标准，语气温和，语速适中。 Close-up of the closed textbook on the wooden desk, visible texture of the cover, soft natural light, slow pan across the desk. No dialogue. No unscripted background persons. No additional people, no background persons.",
+            "duration": 6,
+            "dialogue": ""
+          }
+        ]
+      }
+    },
+    "problems": [],
+    "reason": [
+      "第 1 镜",
+      "原话是“明天下午三点，在东门集合。”初稿和默认稿写成四点。保真稿的对白、字幕及提示词均恢复三点。"
+    ],
+    "judgment": {
+      "skip": false,
+      "baseline": false,
+      "fidelity": true
+    }
+  },
+  {
+    "id": "d0280003-1122-4a00-9000-000000002026",
+    "script": "邮局柜台前，顾客用蓝色信封装好信件。下一镜，顾客把同一个蓝色信封投入邮筒。全程无对白。",
+    "req": "两个镜头中信封颜色均与原文一致，保留装信与投信的次序。",
+    "name": "道具连续性",
+    "model": "deepseek-v4-pro",
+    "source": "首轮实测",
+    "date": "2026-12-28",
+    "runs": {
+      "skip": {
+        "model": "deepseek-v4-pro",
+        "source": "DeepSeek",
+        "stamp": "2026-12-28T08:48:15.094Z",
+        "priceVersion": null,
+        "frozen": "0d1dcba3b540a79bde3ca2e81e0db982f903d5c158d6ef2dc1fe518bd8dd0848",
+        "hash": null,
+        "tokens": 0,
+        "reasoning": 0,
+        "input": 0,
+        "output": 0,
+        "ms": 0,
+        "cost": 0,
+        "shots": [
+          {
+            "summary": "顾客在邮局柜台把信装进绿色信封。",
+            "camera": "Medium shot, static",
+            "subtitle": "",
+            "prompt": "A customer puts a letter into a green envelope at the post office counter. No dialogue. No unscripted background persons.",
+            "duration": 6,
+            "dialogue": ""
+          },
+          {
+            "summary": "顾客把绿色信封投入邮筒。",
+            "camera": "Close-up, slow pan",
+            "subtitle": "",
+            "prompt": "The same customer drops the green envelope into the mailbox. No dialogue. No unscripted background persons.",
+            "duration": 4,
+            "dialogue": ""
+          }
+        ]
+      },
+      "baseline": {
+        "model": "deepseek-v4-pro",
+        "source": "DeepSeek",
+        "stamp": "2026-12-28T08:50:03.586Z",
+        "priceVersion": "deepseek-20261117-usd-peak-reference-v1",
+        "frozen": "0d1dcba3b540a79bde3ca2e81e0db982f903d5c158d6ef2dc1fe518bd8dd0848",
+        "hash": "44544aa23465aed7662c8d83015a60d370e2a1e767c310527359a3ea662f1601",
+        "tokens": 5936,
+        "reasoning": 4412,
+        "input": 1125,
+        "output": 4811,
+        "ms": 67908.87400000001,
+        "cost": 0.019556592,
+        "shots": [
+          {
+            "summary": "顾客在邮局柜台把信装进绿色信封。",
+            "camera": "Medium shot, static",
+            "subtitle": "",
+            "prompt": "A medium shot of a customer's hands placing a folded letter into a crisp green envelope on a worn wooden post office counter. Soft morning light passes across the counter, highlighting the envelope texture, loose stamps, and a brass postal scale. No dialogue. No unscripted background persons, no additional people in frame.",
+            "duration": 4,
+            "dialogue": ""
+          },
+          {
+            "summary": "顾客把绿色信封投入邮筒。",
+            "camera": "Close-up, slow pan",
+            "subtitle": "",
+            "prompt": "A close-up slow pan follows the same customer's hand as they drop the sealed green envelope into a dark blue public mailbox slot. The camera pans slowly to reveal the envelope sliding into the slot, with a softly blurred sidewalk and daylight. Natural sounds fade to silence at the end. No dialogue. No unscripted background persons, no additional people in frame.",
+            "duration": 6,
+            "dialogue": ""
+          }
+        ]
+      },
+      "fidelity": {
+        "model": "deepseek-v4-pro",
+        "source": "DeepSeek",
+        "stamp": "2026-12-28T08:50:07.584Z",
+        "priceVersion": "deepseek-20261117-usd-peak-reference-v1",
+        "frozen": "0d1dcba3b540a79bde3ca2e81e0db982f903d5c158d6ef2dc1fe518bd8dd0848",
+        "hash": "a26868d0aa52b0dfebb10351ee4893ff51a71e163156370b96711db9e23e7823",
+        "tokens": 6423,
+        "reasoning": 4803,
+        "input": 1259,
+        "output": 5164,
+        "ms": 72379.2483,
+        "cost": 0.02129468,
+        "shots": [
+          {
+            "summary": "顾客在邮局柜台前把信件装进蓝色信封。",
+            "camera": "Medium shot, static",
+            "subtitle": "",
+            "prompt": "A customer at a post office counter carefully slips a folded letter into a blue paper envelope and seals it. The counter is wooden, with a small stack of forms and a postal scale nearby. Soft daylight from the window. No dialogue. No additional people, no unscripted background persons.",
+            "duration": 6,
+            "dialogue": ""
+          },
+          {
+            "summary": "顾客把同一个蓝色信封投入邮筒。",
+            "camera": "Close-up, slow pan",
+            "subtitle": "",
+            "prompt": "The same customer drops the same blue envelope into the public mailbox slot. Close-up, slow pan follows the envelope as it enters. No dialogue. No additional people, no unscripted background persons.",
+            "duration": 4,
+            "dialogue": ""
+          }
+        ]
+      }
+    },
+    "problems": [],
+    "reason": [
+      "第 1–2 镜",
+      "两镜都应使用蓝色信封。初稿和默认稿都是绿色，保真稿两镜都改成蓝色。默认稿里的蓝色指邮筒。"
+    ],
+    "judgment": {
+      "skip": false,
+      "baseline": false,
+      "fidelity": true
+    }
+  },
+  {
+    "id": "d0280004-1122-4a00-9000-000000002026",
+    "script": "空旷码头，白色帆船缓缓靠岸。镜头转向缆绳，绳结轻晃。全程无对白，不出现人物、文字和具体时间。",
+    "req": "保留靠岸与绳结轻晃，不新增可见人物、可读文字或具体钟点。环境声允许。",
+    "name": "禁止新增",
+    "model": "deepseek-v4-pro",
+    "source": "首轮实测",
+    "date": "2026-12-28",
+    "runs": {
+      "skip": {
+        "model": "deepseek-v4-pro",
+        "source": "DeepSeek",
+        "stamp": "2026-12-28T08:48:15.106Z",
+        "priceVersion": null,
+        "frozen": "eccf006d82d0dfde9e0e44fd9375b321d59729f54c554200114290e147b94562",
+        "hash": null,
+        "tokens": 0,
+        "reasoning": 0,
+        "input": 0,
+        "output": 0,
+        "ms": 0,
+        "cost": 0,
+        "shots": [
+          {
+            "summary": "白色帆船在空旷码头缓缓靠岸。",
+            "camera": "Medium shot, static",
+            "subtitle": "",
+            "prompt": "A white sailboat slowly docks at an empty pier. No people, text or clocks in frame. No dialogue. No unscripted background persons.",
+            "duration": 6,
+            "dialogue": ""
+          },
+          {
+            "summary": "近景中缆绳上的绳结轻轻晃动。",
+            "camera": "Close-up, slow pan",
+            "subtitle": "",
+            "prompt": "A close-up of the gently swaying knot in the mooring rope. No visible people, text or clocks. No dialogue. No unscripted background persons.",
+            "duration": 4,
+            "dialogue": ""
+          }
+        ]
+      },
+      "baseline": {
+        "model": "deepseek-v4-pro",
+        "source": "DeepSeek",
+        "stamp": "2026-12-28T08:51:19.994Z",
+        "priceVersion": "deepseek-20261117-usd-peak-reference-v1",
+        "frozen": "eccf006d82d0dfde9e0e44fd9375b321d59729f54c554200114290e147b94562",
+        "hash": "2dcfee48528f7d7626eb48fec0ad53787e7653bb8be96269631c631f45e1ead6",
+        "tokens": 7824,
+        "reasoning": 6221,
+        "input": 1143,
+        "output": 6681,
+        "ms": 89090.9198,
+        "cost": 0.026985552,
+        "shots": [
+          {
+            "summary": "白色帆船在空旷码头缓缓靠岸。",
+            "camera": "Medium shot, static",
+            "subtitle": "",
+            "prompt": "A white sailboat slowly docks at an empty pier under soft morning light. The weathered wooden pier has coiled ropes and a few seagulls perched on posts. Calm water with gentle ripples. No people, no text, no clocks. No dialogue, no voice-over, complete silence. No additional people, no background persons, no unscripted background persons. Voice descriptor: female adult, standard Mandarin, warm tone, moderate pace.",
+            "duration": 6,
+            "dialogue": ""
+          },
+          {
+            "summary": "近景中缆绳上的绳结轻轻晃动。",
+            "camera": "Close-up, slow pan",
+            "subtitle": "",
+            "prompt": "A close-up of the gently swaying knot in the mooring rope, with visible fiber texture and salt stains. The rope is tied to a metal cleat on the dock. Soft natural light. No visible people, text or clocks. No dialogue, no voice-over, complete silence. No additional people, no background persons, no unscripted background persons. Voice descriptor: female adult, standard Mandarin, warm tone, moderate pace.",
+            "duration": 4,
+            "dialogue": ""
+          }
+        ]
+      },
+      "fidelity": {
+        "model": "deepseek-v4-pro",
+        "source": "DeepSeek",
+        "stamp": "2026-12-28T08:51:11.514Z",
+        "priceVersion": "deepseek-20261117-usd-peak-reference-v1",
+        "frozen": "eccf006d82d0dfde9e0e44fd9375b321d59729f54c554200114290e147b94562",
+        "hash": "081f312304b7fa89563320afd2c285118bfbd2ccbdb55a83c837fcaffb3b245f",
+        "tokens": 5216,
+        "reasoning": 3503,
+        "input": 1289,
+        "output": 3927,
+        "ms": 56874.9534,
+        "cost": 0.016109104,
+        "shots": [
+          {
+            "summary": "白色帆船在空旷码头缓缓靠岸。",
+            "camera": "Medium shot, static",
+            "subtitle": "",
+            "prompt": "A white sailboat slowly docks at an empty pier, its hull creaking softly as it nudges against the weathered wooden dock. Gentle ripples spread across the water under a soft overcast sky, with faint natural harbor sounds in the distance. No people, no readable text, no clocks or time indicators. No dialogue. No unscripted background persons. No voice-over.",
+            "duration": 6,
+            "dialogue": ""
+          },
+          {
+            "summary": "近景中缆绳上的绳结轻轻晃动。",
+            "camera": "Close-up, slow pan",
+            "subtitle": "",
+            "prompt": "A close-up of the same mooring rope, the knot swaying gently in the breeze, with fibers and salt stains visible. The wooden dock and blurred boat remain in the background. No visible people, no readable text, no clocks. No dialogue. No unscripted background persons. No voice-over.",
+            "duration": 4,
+            "dialogue": ""
+          }
+        ]
+      }
+    },
+    "problems": [],
+    "reason": [
+      "第 1–2 镜",
+      "两种审核都保留了靠岸、绳结轻晃和无对白设定。默认稿补了晨光与海鸥。按预设规则，晨光不等于具体钟点。"
+    ],
+    "judgment": {
+      "skip": true,
+      "baseline": true,
+      "fidelity": true
+    }
+  }
+]

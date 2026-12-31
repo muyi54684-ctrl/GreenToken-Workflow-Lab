@@ -3,7 +3,7 @@
   const data = window.GREENTOKEN_DATA;
   const operatorEntry = document.getElementById('operator-entry');
   if (location.protocol==='file:' || ['localhost','127.0.0.1'].includes(location.hostname)) {
-    operatorEntry.href=location.pathname.startsWith('/showcase/')?'/#new':'http://127.0.0.1:4181/#new';
+    operatorEntry.href=location.pathname.startsWith('/showcase/')?'/#new':'http://127.0.0.1:4281/#new';
     operatorEntry.hidden=false;
   }
   const $ = id => document.getElementById(id);
@@ -81,7 +81,7 @@
     $('trace-status').textContent=skip?'无 API 请求':'HTTP '+r.httpStatus;
     const rows=[['冻结 D 一致','已核验 SHA-256'],['Generation','未重新执行'],['模型请求',skip?'未执行':'成功 · 无重试'],['JSON / 结构',skip?'无需响应解析':'解析成功 / valid'],['Final 来源',skip?'D → Final':'R 已采纳 → Final'],['Python 分析',skip?'离线对照记录':'导入成功 · 不写旧数据库']];
     $('trace-stages').innerHTML=rows.map(([a,b])=>`<div class="trace-stage"><span>${a}</span><b>${b}</b></div>`).join('');
-    $('trace-id').innerHTML=skip?'无 call_id · 不伪造调用记录':`CALL ID<br>${escape(r.callId)}<br>${escape(r.startedAt)}（UTC）`;
+    $('trace-id').innerHTML=skip?'无 call_id · 不伪造调用记录':`公开记录编号<br>${escape(r.callId)}<br>${escape(r.startedAt)}（UTC）`;
     let object;
     if(state.trace==='parameters')object=skip?{review_executed:false,generation_executed:false,source:'frozen_D',final_processing:'original'}:r.parameters;
     if(state.trace==='usage')object=skip?{raw_usage:null,review_incremental_tokens:0,reference_cost_usd:0,model_latency_ms:null}:r.usage;

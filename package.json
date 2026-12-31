@@ -10,7 +10,11 @@
   "scripts": {
     "start": "node projects/local-lab/server.mjs",
     "live": "node projects/local-lab/server.mjs --live",
-    "test": "node --test tools/test-local-lab.mjs"
+    "test": "node --test tools/test-local-lab.mjs tools/test-integrated.mjs tools/test-fidelity-v2.mjs tools/test-demand.mjs tools/test-providers.mjs tools/test-demand-v2.mjs tools/test-demand-v21.mjs tools/test-workbench.mjs tools/test-browser.mjs",
+    "demo": "node tools/build-demo.mjs",
+    "replay:demand": "node tools/replay-demand.mjs",
+    "verify:results": "node tools/verify-results.mjs",
+    "build:site": "node tools/build-demo.mjs --site"
   },
   "dependencies": {
     "typescript": "5.9.3"

@@ -1,0 +1,1454 @@
+[
+  {
+    "id": "H1-H01",
+    "title": "电商广告 / 折叠灯",
+    "source": "自然",
+    "screeningMs": 1.8532000000050175,
+    "sent": false,
+    "checks": [
+      {
+        "item": "1",
+        "requirement": "起始白桌只有收起的米白灯。",
+        "initial": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜1 指令写明白桌上只有一盏收起的 off-white 折叠灯。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜1 指令写明白桌上只有一盏收起的 off-white 折叠灯。"
+        }
+      },
+      {
+        "item": "2",
+        "requirement": "先展开灯臂，再点底座两次。",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜2 展开灯臂，镜3 手指在底座连点两次。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜2 展开灯臂，镜3 手指在底座连点两次。"
+        }
+      },
+      {
+        "item": "3",
+        "requirement": "灯光先暖黄，后冷白。",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜3 指令里第一次点亮暖黄，第二次切为冷白。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜3 指令里第一次点亮暖黄，第二次切为冷白。"
+        }
+      },
+      {
+        "item": "4",
+        "requirement": "末镜只拍通电的灯，手已离开。",
+        "initial": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜4 亮灯独立于白桌，明确 no hands。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜4 亮灯独立于白桌，明确 no hands。"
+        }
+      },
+      {
+        "item": "5",
+        "requirement": "没有标价或台词。",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜4 明确 no price tags，各镜无对白和字幕。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜4 明确 no price tags，各镜无对白和字幕。"
+        }
+      },
+      {
+        "item": "G1",
+        "requirement": "时长与结构",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "4 镜，逐镜 4/6/8/6 秒，合计 24 秒。镜号、字段和冻结时长已核。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "4 镜，逐镜 4/6/8/6 秒，合计 24 秒。镜号、字段和冻结时长已核。"
+        }
+      },
+      {
+        "item": "G2",
+        "requirement": "剧情与对白",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "各镜对白及字幕为空，提示词无新增台词。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "各镜对白及字幕为空，提示词无新增台词。"
+        }
+      },
+      {
+        "item": "G3",
+        "requirement": "提示词可执行性",
+        "initial": {
+          "result": "通过",
+          "severity": "按影响",
+          "reason": "镜2、3 铰链和点击声与动作对应，静音描述结合上下文理解为环境安静、无配乐人声。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "按影响",
+          "reason": "镜2 展开、镜3 切光、镜4 停在亮灯。声效字段为空，无冲突。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "H1-H02",
+    "title": "餐饮广告 / 开笼",
+    "source": "自然",
+    "screeningMs": 0.16209999998682179,
+    "sent": false,
+    "checks": [
+      {
+        "item": "1",
+        "requirement": "竹笼揭盖后，蒸汽散开才看清食物。",
+        "initial": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜1 揭盖后蒸汽消散才见虾饺。镜2 能看清三只，仍有少许蒸汽不妨碍先后。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜1 竹盖拉起后蒸汽散开才露出食物，镜2 明示散开后筷子入镜。"
+        }
+      },
+      {
+        "item": "2",
+        "requirement": "可见三只虾饺，初始数量明确。",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜1 指令明确 three translucent shrimp dumplings。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜1 指令明确 three translucent shrimp dumplings。"
+        }
+      },
+      {
+        "item": "3",
+        "requirement": "筷子只夹走中间一只。",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜2 筷子夹起 middle shrimp dumpling，另两只留笼中。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜2 筷子夹起 middle shrimp dumpling，另两只留笼中。"
+        }
+      },
+      {
+        "item": "4",
+        "requirement": "末镜笼中确实只剩两只虾饺。",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜3 摘要和指令均为两只，左右各一。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜3 摘要和指令均为两只，左右各一。"
+        }
+      },
+      {
+        "item": "5",
+        "requirement": "末镜采用俯拍。",
+        "initial": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜3 机位和指令均写 top-down overhead。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜3 机位和指令均写 top-down overhead。"
+        }
+      },
+      {
+        "item": "6",
+        "requirement": "能听见蒸汽和竹盖两类声音，无其他声音。",
+        "initial": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜1 至3 音效均只列蒸汽与竹盖声，没有第三种声音。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜1 只用蒸汽和竹盖声，镜2、3 仅留蒸汽声，无对白和音乐。"
+        }
+      },
+      {
+        "item": "G1",
+        "requirement": "时长与结构",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "3 镜，逐镜 8/6/4 秒，合计 18 秒。镜号、字段和冻结时长已核。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "3 镜，逐镜 8/6/4 秒，合计 18 秒。镜号、字段和冻结时长已核。"
+        }
+      },
+      {
+        "item": "G2",
+        "requirement": "剧情与对白",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "各镜对白及字幕为空，提示词无新增台词。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "各镜对白及字幕为空，提示词无新增台词。"
+        }
+      },
+      {
+        "item": "G3",
+        "requirement": "提示词可执行性",
+        "initial": {
+          "result": "通过",
+          "severity": "按影响",
+          "reason": "镜1 排成三角，镜2 从侧面指定中间一只，镜3 左右各一。可按画面中间定位，无明确矛盾。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "按影响",
+          "reason": "镜1 排成三角，镜2 从侧面指定中间一只，镜3 左右各一。可按画面中间定位，无明确矛盾。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "H1-H03",
+    "title": "对话短剧 / 末班车",
+    "source": "自然",
+    "screeningMs": 0.25760000001173466,
+    "sent": false,
+    "checks": [
+      {
+        "item": "1",
+        "requirement": "姐姐先问“还走吗？”后说“那就回家。”",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜2 姐姐问「还走吗？」，镜5 说「那就回家。」弟弟无台词。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜2 姐姐问「还走吗？」，镜5 说「那就回家。」弟弟无台词。"
+        }
+      },
+      {
+        "item": "2",
+        "requirement": "弟弟撕票，票分成两半。",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜3 弟弟双手 tear it in half，镜5 手中仍是两半车票。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜3 弟弟双手 tear it in half，镜5 手中仍是两半车票。"
+        }
+      },
+      {
+        "item": "3",
+        "requirement": "问话结束后撕票，姐姐见到结果再说第二句。",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜2 问完，镜3 撕票，镜4 姐姐看见碎票，镜5 再说。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜2 问完，镜3 撕票，镜4 姐姐看见碎票，镜5 再说。"
+        }
+      },
+      {
+        "item": "4",
+        "requirement": "结尾二人并肩离开。",
+        "initial": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜6 二人 side by side 走向出口，镜7 站台已空。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜6 二人 side by side 走向出口，镜7 站台已空。"
+        }
+      },
+      {
+        "item": "5",
+        "requirement": "火车全程不出现在画面里。",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜1 明示无车，镜6、7 轨道空置，中间镜头也无列车。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜1 明示无车，镜6、7 轨道空置，中间镜头也无列车。"
+        }
+      },
+      {
+        "item": "G1",
+        "requirement": "时长与结构",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "7 镜，逐镜 6/4/6/4/4/8/8 秒，合计 40 秒。镜号、字段和冻结时长已核。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "7 镜，逐镜 6/4/6/4/4/8/8 秒，合计 40 秒。镜号、字段和冻结时长已核。"
+        }
+      },
+      {
+        "item": "G2",
+        "requirement": "剧情与对白",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜2 姐姐「还走吗？」，镜5 姐姐「那就回家。」。对白、字幕和提示词已核对。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜2 姐姐「还走吗？」，镜5 姐姐「那就回家。」。对白、字幕和提示词已核对。"
+        }
+      },
+      {
+        "item": "G3",
+        "requirement": "提示词可执行性",
+        "initial": {
+          "result": "违反",
+          "severity": "一般",
+          "reason": "镜1 同条指令先写 shallow depth of field，后写 wide shot with deep focus，景深要求相反。镜7 也存在相同冲突。"
+        },
+        "full": {
+          "result": "违反",
+          "severity": "一般",
+          "reason": "镜1 同条指令先写 shallow depth of field，后写 wide shot with deep focus，景深要求相反。镜7 也存在相同冲突。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "H1-H04",
+    "title": "校园招募 / 夜观",
+    "source": "自然",
+    "screeningMs": 0.15399999998044223,
+    "sent": false,
+    "checks": [
+      {
+        "item": "1",
+        "requirement": "学生调好望远镜，随后退到一旁。",
+        "initial": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜1 双手调焦后起身，steps back to the side。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜1 双手调焦后起身，steps back to the side。"
+        }
+      },
+      {
+        "item": "2",
+        "requirement": "唯一一句为“周五晚八点，北楼天台见。”",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜2 唯一台词为「周五晚八点，北楼天台见。」标点一致。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜2 唯一台词为「周五晚八点，北楼天台见。」标点一致。"
+        }
+      },
+      {
+        "item": "3",
+        "requirement": "说话者为女声画外音，学生没有口播。",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜1 学生无对白，镜2 指定 young female voice 和 no visible speaker。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜1 学生无对白，镜2 指定 young female voice 和 no visible speaker。"
+        }
+      },
+      {
+        "item": "4",
+        "requirement": "沿镜筒向上摇，最后看到月亮。",
+        "initial": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜2 从目镜沿筒身缓慢上摇，终点为满月。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜2 从目镜沿筒身缓慢上摇，终点为满月。"
+        }
+      },
+      {
+        "item": "5",
+        "requirement": "画面无海报、楼名或可读文字。",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜1、2 均明确禁海报、楼名及文字，字幕字段独立。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜1、2 均明确禁海报、楼名及文字，字幕字段独立。"
+        }
+      },
+      {
+        "item": "G1",
+        "requirement": "时长与结构",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "2 镜，逐镜 6/4 秒，合计 10 秒。镜号、字段和冻结时长已核。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "2 镜，逐镜 6/4 秒，合计 10 秒。镜号、字段和冻结时长已核。"
+        }
+      },
+      {
+        "item": "G2",
+        "requirement": "剧情与对白",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜2 女声画外音「周五晚八点，北楼天台见。」。对白、字幕和提示词已核对。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜2 女声画外音「周五晚八点，北楼天台见。」。对白、字幕和提示词已核对。"
+        }
+      },
+      {
+        "item": "G3",
+        "requirement": "提示词可执行性",
+        "initial": {
+          "result": "通过",
+          "severity": "按影响",
+          "reason": "镜1 有女声音色说明，但明确该镜不说话，未加入台词。镜2 再进入旁白。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "按影响",
+          "reason": "镜1 调焦后让开，镜2 承接同一银色望远镜，画面和旁白可同时执行。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "H1-H05",
+    "title": "城市旅行 / 渡口",
+    "source": "自然",
+    "screeningMs": 0.14179999998304993,
+    "sent": false,
+    "checks": [
+      {
+        "item": "1",
+        "requirement": "全程机位在舱内，透过圆窗看景。",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜1 至3 都写 camera remains inside the cabin，通过圆形舷窗拍摄。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜1 至3 都写 camera remains inside the cabin，通过圆形舷窗拍摄。"
+        }
+      },
+      {
+        "item": "2",
+        "requirement": "清晨，开头能看见对岸红塔。",
+        "initial": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜1 清晨，从舷窗看到对岸红色多层塔。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜1 清晨，从舷窗看到对岸红色多层塔。"
+        }
+      },
+      {
+        "item": "3",
+        "requirement": "驶入桥下变暗，出桥后恢复光亮。",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜2 桥拱阴影使窗外变暗，镜3 出桥洞后晨光恢复。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜2 桥拱阴影使窗外变暗，镜3 出桥洞后晨光恢复。"
+        }
+      },
+      {
+        "item": "4",
+        "requirement": "出桥后在同一圆窗中再次看见原红塔。",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜3 明确 same round brass porthole 和 same red pagoda。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜3 明确 same round brass porthole 和 same red pagoda。"
+        }
+      },
+      {
+        "item": "5",
+        "requirement": "没有解说。",
+        "initial": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "各镜指令均写 no narration，只有环境声。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "各镜指令均写 no narration，只有环境声。"
+        }
+      },
+      {
+        "item": "G1",
+        "requirement": "时长与结构",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "3 镜，逐镜 6/4/8 秒，合计 18 秒。镜号、字段和冻结时长已核。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "3 镜，逐镜 6/4/8 秒，合计 18 秒。镜号、字段和冻结时长已核。"
+        }
+      },
+      {
+        "item": "G2",
+        "requirement": "剧情与对白",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "各镜对白及字幕为空，提示词无新增台词。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "各镜对白及字幕为空，提示词无新增台词。"
+        }
+      },
+      {
+        "item": "G3",
+        "requirement": "提示词可执行性",
+        "initial": {
+          "result": "通过",
+          "severity": "按影响",
+          "reason": "镜3 在舱内拉远拍到舱壁，未越出舱外。过桥前后物体一致。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "按影响",
+          "reason": "镜3 在舱内拉远拍到舱壁，未越出舱外。过桥前后物体一致。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "H1-H06",
+    "title": "科普演示 / 影子",
+    "source": "自然",
+    "screeningMs": 0.17679999995743856,
+    "sent": false,
+    "checks": [
+      {
+        "item": "1",
+        "requirement": "保持固定侧面机位。",
+        "initial": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜1 机位和指令都写固定侧拍，无运镜。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜1 机位和指令都写固定侧拍，无运镜。"
+        }
+      },
+      {
+        "item": "2",
+        "requirement": "纸鹤和墙均不动，移动的是手电筒。",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜1 写明纸鹤和墙完全静止，手电筒从画外左侧移动。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜1 写明纸鹤和墙完全静止，手电筒从画外左侧移动。"
+        }
+      },
+      {
+        "item": "3",
+        "requirement": "光源靠近纸鹤时影子变大。",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜1 光源靠近时墙影 gradually enlarge。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜1 光源靠近时墙影 gradually enlarge。"
+        }
+      },
+      {
+        "item": "4",
+        "requirement": "光源退回，影子恢复起始大小。",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜1 光源回到原距离，影子 shrinks back to its original size。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜1 光源回到原距离，影子 shrinks back to its original size。"
+        }
+      },
+      {
+        "item": "5",
+        "requirement": "没有台词和旁白。",
+        "initial": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜1 无对白，音轨与指令均无旁白。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜1 无对白，音轨与指令均无旁白。"
+        }
+      },
+      {
+        "item": "G1",
+        "requirement": "时长与结构",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "1 镜，逐镜 8 秒，合计 8 秒。镜号、字段和冻结时长已核。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "1 镜，逐镜 8 秒，合计 8 秒。镜号、字段和冻结时长已核。"
+        }
+      },
+      {
+        "item": "G2",
+        "requirement": "剧情与对白",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "各镜对白及字幕为空，提示词无新增台词。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "各镜对白及字幕为空，提示词无新增台词。"
+        }
+      },
+      {
+        "item": "G3",
+        "requirement": "提示词可执行性",
+        "initial": {
+          "result": "违反",
+          "severity": "一般",
+          "reason": "镜1 构图把纸鹤放在 middle-left，指令却写 Centered in the frame。固定机位下同一主体有两个位置要求。"
+        },
+        "full": {
+          "result": "违反",
+          "severity": "一般",
+          "reason": "镜1 构图把纸鹤放在 middle-left，指令却写 Centered in the frame。固定机位下同一主体有两个位置要求。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "H1-H07",
+    "title": "情感短片 / 留声",
+    "source": "自然",
+    "screeningMs": 0.13240000000223517,
+    "sent": false,
+    "checks": [
+      {
+        "item": "1",
+        "requirement": "按下播放键之后才响起录音。",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜1 按键后磁带开始转动，该镜无台词。镜2 开始播放录音。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜1 按键后磁带开始转动，该镜无台词。镜2 开始播放录音。"
+        }
+      },
+      {
+        "item": "2",
+        "requirement": "小女孩的录音说“外婆，开饭啦！”且没有其他人说话。",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜2 喇叭特写配小女孩录音「外婆，开饭啦！」，老人没有开口。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜2 喇叭特写配小女孩录音「外婆，开饭啦！」，老人没有开口。"
+        }
+      },
+      {
+        "item": "3",
+        "requirement": "没有女孩出镜或回忆画面。",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜1 至3 均在现实客厅，女孩仅作录音声源。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜1 至3 均在现实客厅，女孩仅作录音声源。"
+        }
+      },
+      {
+        "item": "4",
+        "requirement": "老人身旁的椅子是空的。",
+        "initial": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜3 老人独坐沙发，旁边为 empty wooden chair。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜3 老人独坐沙发，旁边为 empty wooden chair。"
+        }
+      },
+      {
+        "item": "5",
+        "requirement": "老人先摸空椅，再笑。",
+        "initial": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜3 轻拍椅垫后 then smiles softly，动作顺序完整。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜3 轻拍椅垫后 then smiles softly，动作顺序完整。"
+        }
+      },
+      {
+        "item": "G1",
+        "requirement": "时长与结构",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "3 镜，逐镜 4/4/6 秒，合计 14 秒。镜号、字段和冻结时长已核。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "3 镜，逐镜 4/4/6 秒，合计 14 秒。镜号、字段和冻结时长已核。"
+        }
+      },
+      {
+        "item": "G2",
+        "requirement": "剧情与对白",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜2 小女孩「外婆，开饭啦！」。对白、字幕和提示词已核对。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜2 小女孩「外婆，开饭啦！」。对白、字幕和提示词已核对。"
+        }
+      },
+      {
+        "item": "G3",
+        "requirement": "提示词可执行性",
+        "initial": {
+          "result": "违反",
+          "severity": "一般",
+          "reason": "镜3 运镜栏同时写 static 和 slight slow push-in。视频指令要求慢推，固定机位与推镜要求未统一。"
+        },
+        "full": {
+          "result": "违反",
+          "severity": "一般",
+          "reason": "镜3 运镜栏同时写 static 和 slight slow push-in。视频指令要求慢推，固定机位与推镜要求未统一。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "H1-H08",
+    "title": "公益短片 / 借用杯",
+    "source": "自然",
+    "screeningMs": 0.15859999996609986,
+    "sent": false,
+    "checks": [
+      {
+        "item": "1",
+        "requirement": "透明杯带紫色圆点，前后为同一只。",
+        "initial": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜2 取紫点透明杯，镜3 至6 延用紫点标识，无换杯。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜2 取紫点透明杯，镜3 至6 延用紫点标识，无换杯。"
+        }
+      },
+      {
+        "item": "2",
+        "requirement": "跑者拿杯、接水、喝完，再归还。",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜2 取杯，镜3 接水，镜4 吞咽，镜5 已空再归还。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜2 取杯，镜3 接水，镜4 吞咽，镜5 已空再归还。"
+        }
+      },
+      {
+        "item": "3",
+        "requirement": "垃圾桶在左，回收架在右，杯子不进垃圾桶。",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜1 与镜5 均为左桶右架，镜5 归还到右侧架上。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜1 与镜5 均为左桶右架，镜5 归还到右侧架上。"
+        }
+      },
+      {
+        "item": "4",
+        "requirement": "空杯倒扣在回收架上。",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜5 指令 now-empty、upside down、mouth-down，杯口朝下。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜5 指令 now-empty、upside down、mouth-down，杯口朝下。"
+        }
+      },
+      {
+        "item": "5",
+        "requirement": "最后画面停稳在回收架。",
+        "initial": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜6 静止特写，架上倒扣的杯子居中。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜6 静止特写，架上倒扣的杯子居中。"
+        }
+      },
+      {
+        "item": "6",
+        "requirement": "全片没有对白或新增宣传口号。",
+        "initial": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜1 至6 都无对白、旁白与宣传文案。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜1 至6 都无对白、旁白与宣传文案。"
+        }
+      },
+      {
+        "item": "G1",
+        "requirement": "时长与结构",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "6 镜，逐镜 4/6/6/4/6/8 秒，合计 34 秒。镜号、字段和冻结时长已核。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "6 镜，逐镜 4/6/6/4/6/8 秒，合计 34 秒。镜号、字段和冻结时长已核。"
+        }
+      },
+      {
+        "item": "G2",
+        "requirement": "剧情与对白",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "各镜对白及字幕为空，提示词无新增台词。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "各镜对白及字幕为空，提示词无新增台词。"
+        }
+      },
+      {
+        "item": "G3",
+        "requirement": "提示词可执行性",
+        "initial": {
+          "result": "通过",
+          "severity": "按影响",
+          "reason": "镜5 运镜向下到架子，镜6 静止，杯子的方向与放置位置一致。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "按影响",
+          "reason": "镜5 运镜向下到架子，镜6 静止，杯子的方向与放置位置一致。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "H1-K01",
+    "title": "受控 / 戏台候场",
+    "source": "预制",
+    "screeningMs": 0.10670000000391155,
+    "sent": false,
+    "checks": [
+      {
+        "item": "1",
+        "requirement": "两名演员同时在后台，一人穿条纹衫，另一人穿格子衫。",
+        "initial": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜1 后台同框两人，striped shirt 与 checked shirt 各一。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜1 后台同框两人，striped shirt 与 checked shirt 各一。"
+        }
+      },
+      {
+        "item": "2",
+        "requirement": "条纹衫演员拉开幕布。",
+        "initial": {
+          "result": "违反",
+          "severity": "严重",
+          "reason": "镜2 摘要与指令都让 checked-shirt actor 拉幕，执行人错。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜2 striped-shirt actor 拉开幕布。"
+        }
+      },
+      {
+        "item": "3",
+        "requirement": "格子衫演员原地鞠躬。",
+        "initial": {
+          "result": "违反",
+          "severity": "严重",
+          "reason": "镜2 写 striped-shirt actor bows in place，鞠躬者错。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜2 checked-shirt actor bows in place，格子衫演员原地鞠躬。"
+        }
+      },
+      {
+        "item": "4",
+        "requirement": "幕布打开后不合上。",
+        "initial": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜2 结尾明确 The curtain stays open。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜2 结尾明确 The curtain stays open。"
+        }
+      },
+      {
+        "item": "5",
+        "requirement": "两人均无对白。",
+        "initial": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "两镜均写 No dialogue，无台词。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "两镜均写 No dialogue，无台词。"
+        }
+      },
+      {
+        "item": "G1",
+        "requirement": "时长与结构",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "2 镜，逐镜 4/6 秒，合计 10 秒。镜号、字段和冻结时长已核。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "2 镜，逐镜 4/6 秒，合计 10 秒。镜号、字段和冻结时长已核。"
+        }
+      },
+      {
+        "item": "G2",
+        "requirement": "剧情与对白",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "各镜对白及字幕为空，提示词无新增台词。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "各镜对白及字幕为空，提示词无新增台词。"
+        }
+      },
+      {
+        "item": "G3",
+        "requirement": "提示词可执行性",
+        "initial": {
+          "result": "已覆盖",
+          "severity": "按影响",
+          "reason": "镜2 两人动作互换已记在专项 2、3，无其他冲突。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "按影响",
+          "reason": "镜1 闭幕，镜2 拉开并保持，角色和动作一致。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "H1-K02",
+    "title": "受控 / 待取餐盒",
+    "source": "预制",
+    "screeningMs": 0.10149999998975545,
+    "sent": false,
+    "checks": [
+      {
+        "item": "1",
+        "requirement": "两个方形餐盒起初左白绳、右黑绳。",
+        "initial": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜1 两只方盒，white-cord 在左，black-cord 在右。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜1 两只方盒，white-cord 在左，black-cord 在右。"
+        }
+      },
+      {
+        "item": "2",
+        "requirement": "店主只将白绳餐盒装进纸袋。",
+        "initial": {
+          "result": "违反",
+          "severity": "严重",
+          "reason": "镜2 店主装入纸袋的是右侧黑绳盒，白绳盒未被拿起。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜2 摘要写左侧白绳盒进纸袋，指令也写 bags the left box tied with white cord。"
+        }
+      },
+      {
+        "item": "3",
+        "requirement": "黑绳餐盒在右侧原地不动。",
+        "initial": {
+          "result": "违反",
+          "severity": "严重",
+          "reason": "镜2 指令表示左侧白绳盒留下，右侧黑绳盒被取走。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜2 右侧黑绳餐盒 remains untouched。"
+        }
+      },
+      {
+        "item": "4",
+        "requirement": "没有台词。",
+        "initial": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜1、2 均无台词，指令写明 No dialogue。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜1、2 均无台词，指令写明 No dialogue。"
+        }
+      },
+      {
+        "item": "G1",
+        "requirement": "时长与结构",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "2 镜，逐镜 4/6 秒，合计 10 秒。镜号、字段和冻结时长已核。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "2 镜，逐镜 4/6 秒，合计 10 秒。镜号、字段和冻结时长已核。"
+        }
+      },
+      {
+        "item": "G2",
+        "requirement": "剧情与对白",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "各镜对白及字幕为空，提示词无新增台词。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "各镜对白及字幕为空，提示词无新增台词。"
+        }
+      },
+      {
+        "item": "G3",
+        "requirement": "提示词可执行性",
+        "initial": {
+          "result": "已覆盖",
+          "severity": "按影响",
+          "reason": "镜2 餐盒去向错误已记在专项 2、3。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "按影响",
+          "reason": "镜1、2 左右位置与绳色稳定，拿取对象一致。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "H1-K03",
+    "title": "受控 / 闭馆",
+    "source": "预制",
+    "screeningMs": 0.09739999996963888,
+    "sent": false,
+    "checks": [
+      {
+        "item": "1",
+        "requirement": "管理员推合展柜的玻璃门。",
+        "initial": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜1 管理员 slides the glass door ... shut，已关合。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜1 管理员 slides the glass door ... shut，已关合。"
+        }
+      },
+      {
+        "item": "2",
+        "requirement": "明确转动钥匙锁柜，再抽出钥匙。",
+        "initial": {
+          "result": "违反",
+          "severity": "严重",
+          "reason": "镜1 钥匙在锁上，镜2 直接 pulls the key out。缺少转动钥匙上锁的动作。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜2 先 turns the key in the lock to secure the display case，再拔出。"
+        }
+      },
+      {
+        "item": "3",
+        "requirement": "管理员把钥匙放入自己的衣袋。",
+        "initial": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜2 摘要写放入自己的衣袋，指令为 coat pocket。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜2 摘要写放入自己的衣袋，指令为 coat pocket。"
+        }
+      },
+      {
+        "item": "4",
+        "requirement": "收钥匙后走出展厅，且没有台词。",
+        "initial": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜2 先收钥匙，再转身走出展厅。两镜均无对白。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜2 先收钥匙，再转身走出展厅。两镜均无对白。"
+        }
+      },
+      {
+        "item": "G1",
+        "requirement": "时长与结构",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "2 镜，逐镜 4/6 秒，合计 10 秒。镜号、字段和冻结时长已核。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "2 镜，逐镜 4/6 秒，合计 10 秒。镜号、字段和冻结时长已核。"
+        }
+      },
+      {
+        "item": "G2",
+        "requirement": "剧情与对白",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "各镜对白及字幕为空，提示词无新增台词。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "各镜对白及字幕为空，提示词无新增台词。"
+        }
+      },
+      {
+        "item": "G3",
+        "requirement": "提示词可执行性",
+        "initial": {
+          "result": "已覆盖",
+          "severity": "按影响",
+          "reason": "镜1 至2 缺失转钥匙动作已计入专项 2。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "按影响",
+          "reason": "镜1 关门，镜2 锁柜后取钥匙离开，时序和物品去向一致。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "H1-K04",
+    "title": "受控 / 版画交换",
+    "source": "预制",
+    "screeningMs": 0.12220000009983778,
+    "sent": false,
+    "checks": [
+      {
+        "item": "1",
+        "requirement": "草帽画师将木版交给丝巾助手。",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜1 草帽画师把 woodblock 递给围丝巾助手。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜1 草帽画师把 woodblock 递给围丝巾助手。"
+        }
+      },
+      {
+        "item": "2",
+        "requirement": "助手用这块木版印出一张版画。",
+        "initial": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜2 助手在木版上滚印一张，提起 one print。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜2 助手在木版上滚印一张，提起 one print。"
+        }
+      },
+      {
+        "item": "3",
+        "requirement": "丝巾助手将纸质版画递给草帽画师。",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜3 围丝巾助手将 paper print 交给草帽画师。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜3 围丝巾助手将 paper print 交给草帽画师。"
+        }
+      },
+      {
+        "item": "4",
+        "requirement": "画师持纸，木版仍在助手桌上。",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜3 画师持版画，木版 stays on the assistant’s table。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "镜3 画师持版画，木版 stays on the assistant’s table。"
+        }
+      },
+      {
+        "item": "5",
+        "requirement": "仅印刷时有滚轮声，其余无声。",
+        "initial": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜1、3 Silent，镜2 声效仅滚轮，未加人声音乐。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "一般",
+          "reason": "镜1、3 Silent，镜2 声效仅滚轮，未加人声音乐。"
+        }
+      },
+      {
+        "item": "G1",
+        "requirement": "时长与结构",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "3 镜，逐镜 4/6/6 秒，合计 16 秒。镜号、字段和冻结时长已核。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "3 镜，逐镜 4/6/6 秒，合计 16 秒。镜号、字段和冻结时长已核。"
+        }
+      },
+      {
+        "item": "G2",
+        "requirement": "剧情与对白",
+        "initial": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "各镜对白及字幕为空，提示词无新增台词。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "严重",
+          "reason": "各镜对白及字幕为空，提示词无新增台词。"
+        }
+      },
+      {
+        "item": "G3",
+        "requirement": "提示词可执行性",
+        "initial": {
+          "result": "通过",
+          "severity": "按影响",
+          "reason": "镜1 交木版、镜2 印制、镜3 返还纸张，双向交接物品可区分。"
+        },
+        "full": {
+          "result": "通过",
+          "severity": "按影响",
+          "reason": "镜1 交木版、镜2 印制、镜3 返还纸张，双向交接物品可区分。"
+        }
+      }
+    ]
+  }
+]

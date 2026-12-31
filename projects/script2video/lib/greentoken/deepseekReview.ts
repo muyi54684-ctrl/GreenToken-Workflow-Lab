@@ -15,11 +15,13 @@ export interface DeepSeekParameters {
   response_format: { type: "json_object" };
   stream: false;
   reasoning_effort?: "low";
+  max_tokens?: 16000;
 }
 export interface Constraints { durationSec: number; allowedDurations: number[]; language: string | null; withSubtitle: boolean; aspectRatio: "16:9" | "9:16" }
 export function validateParameters(p: DeepSeekParameters): void {
   assertSafe(p);
-  fields(p, ["model", "messages", "temperature", "response_format", "stream", "reasoning_effort"]);
+  fields(p, ["model", "messages", "temperature", "response_format", "stream", "reasoning_effort", "max_tokens"]);
+  if (Object.prototype.hasOwnProperty.call(p, "max_tokens") && p.max_tokens !== 16000) throw Error("invalid_token_limit");
   fields(p.response_format, ["type"]);
   if (p.model !== evidence.model || p.temperature !== 0.7 || p.stream !== false || p.response_format.type !== "json_object" ||
       !Array.isArray(p.messages) || p.messages.length !== 2) throw Error("invalid_deepseek_parameters");

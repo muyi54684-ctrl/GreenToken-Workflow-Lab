@@ -21,9 +21,9 @@ export function publicReplay(e) {
   for (const [name,r] of Object.entries(e.runs)) {
     if(r.status==='reserved') continue;
     runs[name]={name,status:r.status,failure:r.failure,finalSource:r.finalSource,adopted:r.adopted,
-      draftHash:r.D,metrics:metrics(r.record),R:board(r.R),F:board(r.F)};
+      ...(r.review?{policy:r.policy,review:r.review}:{}),draftHash:r.D,metrics:metrics(r.record),R:board(r.R),F:board(r.F)};
   }
-  return {version:1,id:e.id,mode:e.mode,model:e.model,script:e.script,date:e.created,D:board(e.generation?.draft),
+  return {version:1,id:e.id,mode:e.mode,provider:e.provider??'deepseek',model:e.model,script:e.script,date:e.created,D:board(e.generation?.draft),
     frozen:e.frozen?.D, generation:metrics(e.generation?.record), constraints:e.constraints,runs};
 }
 export async function renderReplay(e) {
